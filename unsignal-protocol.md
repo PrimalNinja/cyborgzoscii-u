@@ -1,11 +1,11 @@
 # UNSIGNAL Protocol Specification — 16-bit / byte
 
 **Author:** Julian Cassin
-**Version:** 1.2 (16-bit / byte configuration)
+**Version:** 1.3 (16-bit / byte configuration)
 
-## SOFTWARE LICENSE v1.2
+## SOFTWARE LICENSE v2.0
 
-UNSIGNAL is released under UNINTELLIGENCE SOFTWARE LICENSE v1.2
+UNSIGNAL is released under UNINTELLIGENCE SOFTWARE LICENSE v2.0
 
 ---
 
@@ -102,7 +102,7 @@ encode = (r,m) => [...m].map(c => [...r].map((b,i)=>b==c?i:[]).flat().sort(()=>M
 decode = (r,a) => a.map(a => r[a]).join('');
 ```
 
-For each message value, collect every ROM index holding that value and pick one at random; decode is `ROM[address]`. ZOSCII itself remains under the MIT license; the UNSIGNAL layer is under UNINTELLIGENCE SOFTWARE LICENSE v1.2.
+For each message value, collect every ROM index holding that value and pick one at random; decode is `ROM[address]`. ZOSCII itself remains under the MIT license; the UNSIGNAL layer is under UNINTELLIGENCE SOFTWARE LICENSE v2.0.
 
 ---
 

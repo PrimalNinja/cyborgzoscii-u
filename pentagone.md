@@ -3,9 +3,9 @@
 **Author:** Julian Cassin
 **Date:** 2026-05-06
 
-## SOFTWARE LICENSE v1.2
+## SOFTWARE LICENSE v2.0
 
-PENTAGONE Protocol is released under UNINTELLIGENCE SOFTWARE LICENSE v1.2
+PENTAGONE Protocol is released under UNINTELLIGENCE SOFTWARE LICENSE v2.0
 
 ---
 
